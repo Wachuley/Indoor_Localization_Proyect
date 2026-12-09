@@ -1,0 +1,4 @@
+features,max_depth,max_features,min_samples_leaf,n_estimators,dist_media_seleccion,dist_media_peor_config
+F0 originales,20,sqrt,2,400,15.219635913563645,15.49288177167386
+F1 + magnitudes,20,sqrt,1,200,15.562198761951766,15.936514550463695
+F2 + magnitudes + sen/cos azimut,20,sqrt,2,200,15.13088631627719,15.523183362243788
